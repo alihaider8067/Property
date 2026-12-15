@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="Property.Api/Property.Api.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="Property.Application/Property.Application.csproj" />
+    <Project Path="Property.Domain/Property.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Property.Identity/Property.Identity.csproj" />
+    <Project Path="Property.Persistence/Property.Persistence.csproj" />
+  </Folder>
+</Solution>
